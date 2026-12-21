@@ -10,7 +10,7 @@ shasum -a 256 -c CHECKSUMS.sha256                 # every file in this repositor
 
 # public snapshots, from the release asset
 tar -xzf input-snapshots.tar.gz
-cd input-snapshots && shasum -a 256 -c SHA256SUMS
+shasum -a 256 -c input-snapshots/SHA256SUMS
 ```
 
 The hashes also match `inputs/SNAPSHOTS.md`, which records each file's internally declared version and

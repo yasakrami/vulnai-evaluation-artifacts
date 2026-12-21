@@ -41,7 +41,7 @@ The upstream checks were run on 2026-12-21 against the live NVD, FIRST EPSS and 
 ```bash
 shasum -a 256 -c CHECKSUMS.sha256                       # files in this repository
 tar -xzf input-snapshots.tar.gz
-(cd input-snapshots && shasum -a 256 -c SHA256SUMS)     # the 35 public snapshots
+shasum -a 256 -c input-snapshots/SHA256SUMS             # the 35 public snapshots
 ```
 
 **2. Traceability.** Pick any CVE from `results/derived/cohort.csv`, find it in the raw scans, and look

@@ -70,7 +70,7 @@ the exploit repositories are moving heads).
 
 ## 4. Execution procedure followed by the authors
 
-1. Verify the inputs: `shasum -a 256 -c SHA256SUMS` inside the extracted `input-snapshots/` folder, and
+1. Verify the inputs: `shasum -a 256 -c input-snapshots/SHA256SUMS` next to the extracted `input-snapshots/` folder, and
    compare `inputs/scans/*` with `CHECKSUMS.sha256`.
 2. Run the evaluation pipeline once (one command, no parameters; all parameters are fixed in
    `docs/METHOD_SPEC.md`, section 1).
