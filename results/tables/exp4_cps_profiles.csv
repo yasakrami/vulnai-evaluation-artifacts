@@ -1,0 +1,5 @@
+profile,weights,CPS
+Baseline (Exploitation-First),"(0.35, 0.25, 0.2, 0.2)",36.39291027041686
+Equal Distribution,"(0.25, 0.25, 0.25, 0.25)",38.36833366263753
+Exploit-Heavy,"(0.45, 0.45, 0.05, 0.05)",26.011706620951493
+Severity-Heavy,"(0.1, 0.1, 0.4, 0.4)",47.63580394390206

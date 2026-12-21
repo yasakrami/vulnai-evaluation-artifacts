@@ -1,0 +1,7 @@
+condition,kev_tier,score,spearman_vs_full,kev_in_top20,kev_mean_rank,top20_jaccard_vs_full
+"Full model: Pi(V) = (I_KEV, R_w)",True,risk_score,1.0,13/13,7.0,1.0
+Without KEV tier: R_w(V) only,False,risk_score,0.9997049009077404,7/13,46.30769230769231,0.5384615384615384
+Without EPSS: KEV tier + CVSS ordering,True,cvss_only,0.7206164368417154,13/13,7.0,0.48148148148148145
+CVSS-only baseline,False,cvss_only,0.7187485488817819,0/13,157.15384615384616,0.0
+EPSS-only (no KEV tier),False,epss_only,0.6768667954488945,10/13,46.0,0.6
+KEV tier + EPSS-only,True,epss_only,0.6774057086779609,13/13,7.0,0.7391304347826086

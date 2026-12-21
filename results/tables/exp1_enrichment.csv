@@ -1,0 +1,9 @@
+Intelligence layer,Platform availability,Positive-match or summary value
+Normalized CVSS base score,1434/1435,mean 6.24
+EPSS exploitation probability,1434/1435,mean 0.151
+CISA KEV lookup,1435/1435,13 KEV-listed (0.9%)
+Valid CWE association,961/1435,mean 1.02 CWEs per mapped CVE
+Exploit-source lookup,1435/1435,330 with at least one match (23.0%)
+  Exploit-DB / Metasploit / GitHub PoC,,285 / 59 / 79
+Dynamic R_w(V) score,1434/1435,mean 34.06
+CVSS version used,,"v3: 449, v2-only: 985, none: 1"

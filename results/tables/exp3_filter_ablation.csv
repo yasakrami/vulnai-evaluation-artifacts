@@ -1,0 +1,8 @@
+rule,retained,deprioritized,reduction_pct,kev_deprioritized,exploit_matched_deprioritized
+"Full rule (EPSS, KEV, exploit)",230,326,58.63309352517986,0,0
+Without EPSS,144,412,74.10071942446042,0,0
+Without KEV,229,327,58.81294964028777,1,0
+Without exploit intelligence,183,373,67.08633093525181,0,47
+EPSS only,182,374,67.26618705035972,1,47
+Exploit intelligence only,143,413,74.28057553956835,1,0
+KEV only,13,543,97.66187050359713,0,131

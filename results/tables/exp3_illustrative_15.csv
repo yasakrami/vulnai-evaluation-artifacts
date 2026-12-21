@@ -1,0 +1,16 @@
+group,cve_id,cvss_score,cvss_severity,epss,kev,has_exploit,msf_available,edb_available,github_available,meets
+Deprioritized: 10 highest CVSS,CVE-2000-0999,10.0,HIGH,0.00418,False,False,False,False,False,False
+Deprioritized: 10 highest CVSS,CVE-2000-0348,10.0,HIGH,0.00461,False,False,False,False,False,False
+Deprioritized: 10 highest CVSS,CVE-1999-0565,10.0,HIGH,0.00467,False,False,False,False,False,False
+Deprioritized: 10 highest CVSS,CVE-1999-0203,10.0,HIGH,0.00483,False,False,False,False,False,False
+Deprioritized: 10 highest CVSS,CVE-1999-0206,10.0,HIGH,0.00495,False,False,False,False,False,False
+Deprioritized: 10 highest CVSS,CVE-2012-3506,10.0,HIGH,0.00539,False,False,False,False,False,False
+Deprioritized: 10 highest CVSS,CVE-2013-1902,10.0,HIGH,0.00596,False,False,False,False,False,False
+Deprioritized: 10 highest CVSS,CVE-2013-1903,10.0,HIGH,0.00596,False,False,False,False,False,False
+Deprioritized: 10 highest CVSS,CVE-2017-7664,10.0,CRITICAL,0.00627,False,False,False,False,False,False
+Deprioritized: 10 highest CVSS,CVE-2007-4548,10.0,HIGH,0.00746,False,False,False,False,False,False
+Meets: KEV,CVE-2021-40438,9.0,CRITICAL,0.94432,True,True,False,False,True,True
+Meets: KEV,CVE-2017-12617,8.1,HIGH,0.94394,True,True,True,True,True,True
+Meets: exploit evidence only,CVE-1999-0204,10.0,HIGH,0.06712,False,True,False,True,False,True
+Meets: exploit evidence only,CVE-1999-0661,10.0,HIGH,0.09851,False,True,False,True,False,True
+Meets: EPSS only,CVE-2013-1966,9.3,HIGH,0.92576,False,False,False,False,False,True

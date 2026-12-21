@@ -1,0 +1,520 @@
+{
+  "manifest_sha256": "5d7bb4843268c8280360f0b0a6e500c36cd26dfd069fc93746fbc08bd802776f",
+  "generated_utc": "2026-12-21T12:52:27+00:00",
+  "files": [
+    {
+      "source": "NVD CVE feed (JSON 1.1)",
+      "file": "data/nvdcve-1.1-1999.json.gz",
+      "bytes": 0,
+      "mtime_utc": "2025-04-03T16:09:59+00:00",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "internal": {
+        "note": "empty file"
+      }
+    },
+    {
+      "source": "NVD CVE feed (JSON 1.1)",
+      "file": "data/nvdcve-1.1-2000.json.gz",
+      "bytes": 0,
+      "mtime_utc": "2025-04-03T16:09:59+00:00",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "internal": {
+        "note": "empty file"
+      }
+    },
+    {
+      "source": "NVD CVE feed (JSON 1.1)",
+      "file": "data/nvdcve-1.1-2001.json.gz",
+      "bytes": 0,
+      "mtime_utc": "2025-04-03T16:09:59+00:00",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "internal": {
+        "note": "empty file"
+      }
+    },
+    {
+      "source": "NVD CVE feed (JSON 1.1)",
+      "file": "data/nvdcve-1.1-2002.json.gz",
+      "bytes": 1477722,
+      "mtime_utc": "2025-04-03T16:09:59+00:00",
+      "sha256": "382ed400221354e098770c6064cd6d5b16160a1f96635b38aa422b008aea7817",
+      "internal": {
+        "CVE_data_timestamp": "2024-04-24T07:01Z",
+        "CVE_data_numberOfCVEs": "6769"
+      }
+    },
+    {
+      "source": "NVD CVE feed (JSON 1.1)",
+      "file": "data/nvdcve-1.1-2003.json.gz",
+      "bytes": 437933,
+      "mtime_utc": "2025-04-03T16:09:59+00:00",
+      "sha256": "23c83fbc82f75b531a82abe25acb47c0474241f6d60a0e250ddcfe18356d2162",
+      "internal": {
+        "CVE_data_timestamp": "2024-04-11T07:04Z",
+        "CVE_data_numberOfCVEs": "1553"
+      }
+    },
+    {
+      "source": "NVD CVE feed (JSON 1.1)",
+      "file": "data/nvdcve-1.1-2004.json.gz",
+      "bytes": 861013,
+      "mtime_utc": "2025-04-03T16:09:59+00:00",
+      "sha256": "43edcff79d31d2d3dfdd2bae5a3b9ddfdf16f5d912077250e083d1e183c29b96",
+      "internal": {
+        "CVE_data_timestamp": "2024-04-24T07:01Z",
+        "CVE_data_numberOfCVEs": "2707"
+      }
+    },
+    {
+      "source": "NVD CVE feed (JSON 1.1)",
+      "file": "data/nvdcve-1.1-2005.json.gz",
+      "bytes": 1356504,
+      "mtime_utc": "2025-04-03T16:09:59+00:00",
+      "sha256": "b9677962cfe93d62b9f2a07dc8ebf59094519abb3a3cfff5021447488c2b39aa",
+      "internal": {
+        "CVE_data_timestamp": "2024-04-11T07:04Z",
+        "CVE_data_numberOfCVEs": "4766"
+      }
+    },
+    {
+      "source": "NVD CVE feed (JSON 1.1)",
+      "file": "data/nvdcve-1.1-2006.json.gz",
+      "bytes": 2136313,
+      "mtime_utc": "2025-04-03T16:09:59+00:00",
+      "sha256": "e702cb57d1c5e631336c32cdb88512ba6724ba742913e2c529f60df6c7c95a7b",
+      "internal": {
+        "CVE_data_timestamp": "2024-04-24T07:01Z",
+        "CVE_data_numberOfCVEs": "7142"
+      }
+    },
+    {
+      "source": "NVD CVE feed (JSON 1.1)",
+      "file": "data/nvdcve-1.1-2007.json.gz",
+      "bytes": 2114585,
+      "mtime_utc": "2025-04-03T16:09:59+00:00",
+      "sha256": "eb65ed8f7c9a7419435fc01b839c8a4562ea1783afd9b9231ac5ed56b84af653",
+      "internal": {
+        "CVE_data_timestamp": "2024-04-27T07:01Z",
+        "CVE_data_numberOfCVEs": "6580"
+      }
+    },
+    {
+      "source": "NVD CVE feed (JSON 1.1)",
+      "file": "data/nvdcve-1.1-2008.json.gz",
+      "bytes": 2170272,
+      "mtime_utc": "2025-04-03T16:09:59+00:00",
+      "sha256": "b1fa5cd530b02fe7b0f79bdc021ddf05b0c8a588b360d6146c1fc61e204472ef",
+      "internal": {
+        "CVE_data_timestamp": "2024-04-11T07:03Z",
+        "CVE_data_numberOfCVEs": "7176"
+      }
+    },
+    {
+      "source": "NVD CVE feed (JSON 1.1)",
+      "file": "data/nvdcve-1.1-2009.json.gz",
+      "bytes": 1962211,
+      "mtime_utc": "2025-04-03T16:09:59+00:00",
+      "sha256": "e845601a132679f50690f065739bbba094c6a240879ff484e937e9ce68ee2274",
+      "internal": {
+        "CVE_data_timestamp": "2024-04-11T07:03Z",
+        "CVE_data_numberOfCVEs": "5040"
+      }
+    },
+    {
+      "source": "NVD CVE feed (JSON 1.1)",
+      "file": "data/nvdcve-1.1-2010.json.gz",
+      "bytes": 1924681,
+      "mtime_utc": "2025-04-03T16:09:59+00:00",
+      "sha256": "82adba9e6e5355ba68789a252a671df056c0ab4f10e1184e9e3649266d3df366",
+      "internal": {
+        "CVE_data_timestamp": "2024-04-11T07:03Z",
+        "CVE_data_numberOfCVEs": "5217"
+      }
+    },
+    {
+      "source": "NVD CVE feed (JSON 1.1)",
+      "file": "data/nvdcve-1.1-2011.json.gz",
+      "bytes": 1809436,
+      "mtime_utc": "2025-04-03T16:09:59+00:00",
+      "sha256": "fdb00ccf66a4a3184ec5270bf001c5b33c95f08b59e9e5a7809d674ceb97b10e",
+      "internal": {
+        "CVE_data_timestamp": "2024-04-24T07:01Z",
+        "CVE_data_numberOfCVEs": "4861"
+      }
+    },
+    {
+      "source": "NVD CVE feed (JSON 1.1)",
+      "file": "data/nvdcve-1.1-2012.json.gz",
+      "bytes": 2021576,
+      "mtime_utc": "2025-04-03T16:09:59+00:00",
+      "sha256": "720ece7bc4300c595a3dbfb9417a344234fb2e037b8bd82a2ee1b85b97d5c181",
+      "internal": {
+        "CVE_data_timestamp": "2024-04-27T07:01Z",
+        "CVE_data_numberOfCVEs": "5891"
+      }
+    },
+    {
+      "source": "NVD CVE feed (JSON 1.1)",
+      "file": "data/nvdcve-1.1-2013.json.gz",
+      "bytes": 2396363,
+      "mtime_utc": "2025-04-03T16:09:59+00:00",
+      "sha256": "45c5c80396fc291bbab2a63ebfaa831fe9aadba2e45b0f76505fa6134226d73a",
+      "internal": {
+        "CVE_data_timestamp": "2024-05-02T07:02Z",
+        "CVE_data_numberOfCVEs": "6780"
+      }
+    },
+    {
+      "source": "NVD CVE feed (JSON 1.1)",
+      "file": "data/nvdcve-1.1-2014.json.gz",
+      "bytes": 2347582,
+      "mtime_utc": "2025-04-03T16:09:59+00:00",
+      "sha256": "cdb2462f2ff128c21f9086120bcab983d967110b1e07d120f5f27641143b0d48",
+      "internal": {
+        "CVE_data_timestamp": "2024-04-11T07:03Z",
+        "CVE_data_numberOfCVEs": "8981"
+      }
+    },
+    {
+      "source": "NVD CVE feed (JSON 1.1)",
+      "file": "data/nvdcve-1.1-2015.json.gz",
+      "bytes": 2250012,
+      "mtime_utc": "2025-04-03T16:09:59+00:00",
+      "sha256": "2e5db07169affec0e26bdba62fcb137743e2e3d5dca97de77a81c7f9d647bcf5",
+      "internal": {
+        "CVE_data_timestamp": "2024-04-23T07:01Z",
+        "CVE_data_numberOfCVEs": "8747"
+      }
+    },
+    {
+      "source": "NVD CVE feed (JSON 1.1)",
+      "file": "data/nvdcve-1.1-2016.json.gz",
+      "bytes": 2698792,
+      "mtime_utc": "2025-04-03T16:09:59+00:00",
+      "sha256": "08f40774de95ed93c7b75a55e50b65f4d963508d1c7a6199478dbdbaaf37a9c4",
+      "internal": {
+        "CVE_data_timestamp": "2024-05-03T07:02Z",
+        "CVE_data_numberOfCVEs": "10548"
+      }
+    },
+    {
+      "source": "NVD CVE feed (JSON 1.1)",
+      "file": "data/nvdcve-1.1-2017.json.gz",
+      "bytes": 3831494,
+      "mtime_utc": "2025-04-03T16:09:59+00:00",
+      "sha256": "f83f98698418f24c30dc31b8d7c45d760bc3253da5011df2ba5582a94046aaff",
+      "internal": {
+        "CVE_data_timestamp": "2024-05-01T07:01Z",
+        "CVE_data_numberOfCVEs": "16981"
+      }
+    },
+    {
+      "source": "NVD CVE feed (JSON 1.1)",
+      "file": "data/nvdcve-1.1-2018.json.gz",
+      "bytes": 4154850,
+      "mtime_utc": "2025-04-03T16:10:00+00:00",
+      "sha256": "07722c7313c37365949e8405052e66784ae1f927ed42fd4aebaf8aa6ffe7ae63",
+      "internal": {
+        "CVE_data_timestamp": "2024-04-23T07:01Z",
+        "CVE_data_numberOfCVEs": "17351"
+      }
+    },
+    {
+      "source": "NVD CVE feed (JSON 1.1)",
+      "file": "data/nvdcve-1.1-2019.json.gz",
+      "bytes": 4726463,
+      "mtime_utc": "2025-04-03T16:10:00+00:00",
+      "sha256": "21ebbcace8ab7417a518273e6cdcc4a7dee9c33506ba8bf37153160434310572",
+      "internal": {
+        "CVE_data_timestamp": "2024-05-02T07:01Z",
+        "CVE_data_numberOfCVEs": "16981"
+      }
+    },
+    {
+      "source": "NVD CVE feed (JSON 1.1)",
+      "file": "data/nvdcve-1.1-2020.json.gz",
+      "bytes": 5850500,
+      "mtime_utc": "2025-04-03T16:10:00+00:00",
+      "sha256": "6e324633b253ff983afd7e8f2cef251959f67257a91209a9d5d0898d3009153d",
+      "internal": {
+        "CVE_data_timestamp": "2024-05-04T07:01Z",
+        "CVE_data_numberOfCVEs": "20466"
+      }
+    },
+    {
+      "source": "NVD CVE feed (JSON 1.1)",
+      "file": "data/nvdcve-1.1-2021.json.gz",
+      "bytes": 6656075,
+      "mtime_utc": "2025-04-03T16:10:00+00:00",
+      "sha256": "81fd752f03a8d0eeb794136104158354ac083c761ed0752ba6a98cad9d317fd2",
+      "internal": {
+        "CVE_data_timestamp": "2024-05-04T07:00Z",
+        "CVE_data_numberOfCVEs": "22428"
+      }
+    },
+    {
+      "source": "NVD CVE feed (JSON 1.1)",
+      "file": "data/nvdcve-1.1-2022.json.gz",
+      "bytes": 6515669,
+      "mtime_utc": "2025-04-03T16:10:00+00:00",
+      "sha256": "89b64c1873eecd21318aff14cdb9e800c31acc864826a06b126c482174b9d159",
+      "internal": {
+        "CVE_data_timestamp": "2024-05-04T07:00Z",
+        "CVE_data_numberOfCVEs": "24712"
+      }
+    },
+    {
+      "source": "NVD CVE feed (JSON 1.1)",
+      "file": "data/nvdcve-1.1-2023.json.gz",
+      "bytes": 7011235,
+      "mtime_utc": "2025-04-03T16:10:00+00:00",
+      "sha256": "ad55fa877777d26876f8cdca3509f3d30e201e58eb0d3d61459779a9994892ca",
+      "internal": {
+        "CVE_data_timestamp": "2024-05-06T07:00Z",
+        "CVE_data_numberOfCVEs": "27588"
+      }
+    },
+    {
+      "source": "NVD CVE feed (JSON 1.1)",
+      "file": "data/nvdcve-1.1-2024.json.gz",
+      "bytes": 9647410,
+      "mtime_utc": "2025-04-16T12:35:25+00:00",
+      "sha256": "10da8fad152a2e7aeae18bb7b42d4a56222a968a05832c74a107dcd12ab45246",
+      "internal": {
+        "CVE_data_timestamp": "2025-04-16T07:00Z",
+        "CVE_data_numberOfCVEs": "37684"
+      }
+    },
+    {
+      "source": "NVD CVE feed (JSON 1.1)",
+      "file": "data/nvdcve-1.1-2025.json.gz",
+      "bytes": 1670451,
+      "mtime_utc": "2025-04-16T12:35:52+00:00",
+      "sha256": "c5fd7e8012a916f1b9e3c7208fd94281cb7e02b10c30cea4e2014c36606f4af8",
+      "internal": {
+        "CVE_data_timestamp": "2025-04-16T07:00Z",
+        "CVE_data_numberOfCVEs": "8857"
+      }
+    },
+    {
+      "source": "FIRST EPSS daily snapshot",
+      "file": "data/epss_scores-2025-04-17.gz",
+      "bytes": 1843916,
+      "mtime_utc": "2025-04-18T06:59:07+00:00",
+      "sha256": "94fb2305be2c0c34d6825611b83c701a37aec0c14942d6fbcc3b9714003bcd21",
+      "internal": {
+        "header": "#model_version:v2025.03.14,score_date:2025-04-17T12:55:00Z"
+      }
+    },
+    {
+      "source": "CISA KEV catalog",
+      "file": "data/known_exploited_vulnerabilities.csv",
+      "bytes": 764652,
+      "mtime_utc": "2025-12-05T11:10:59+00:00",
+      "sha256": "13fa1ecfa68d0e180ec30d1e608bf1c1e231bf4cbdfda12a48c849a7ba829d54",
+      "internal": {
+        "entries": 1463,
+        "min_dateAdded": "2021-11-03",
+        "max_dateAdded": "2025-11-21"
+      }
+    },
+    {
+      "source": "MITRE CWE",
+      "file": "data/cwec_v4.17.xml",
+      "bytes": 14976132,
+      "mtime_utc": "2025-04-03T06:23:26+00:00",
+      "sha256": "c1fd89ebe386ad30542b94e8efdd79ba0b78d1b3e9eda37bee44798a06127e5d",
+      "internal": {
+        "Name": "CWE",
+        "Version": "4.17",
+        "Date": "2025-04-03"
+      }
+    },
+    {
+      "source": "MITRE CAPEC",
+      "file": "data/capec_latest.xml",
+      "bytes": 3849998,
+      "mtime_utc": "2025-11-20T17:54:42+00:00",
+      "sha256": "70279a2dff0cb0ad79e546adb07828335a704ad5210e047e09e986172fc9e34d",
+      "internal": {
+        "Name": "CAPEC",
+        "Version": "3.9",
+        "Date": "2023-01-24"
+      }
+    },
+    {
+      "source": "MITRE ATT&CK Enterprise (STIX 2.1)",
+      "file": "data/enterprise-attack-18.0.json",
+      "bytes": 50778972,
+      "mtime_utc": "2025-12-05T11:10:31+00:00",
+      "sha256": "ff94838b09edfe7d59eec1cd7af0a1e229c4bc0ae0bdfa98ad170aeec9c3e272",
+      "internal": {
+        "objects": 24774,
+        "collection_version": "18.0",
+        "collection_modified": "2025-10-28T14:00:00.188Z",
+        "max_modified": "2025-10-28T14:00:00.188Z"
+      }
+    },
+    {
+      "source": "Exploit intelligence export (edb)",
+      "file": "data/Exploit_EDB",
+      "bytes": 15051355,
+      "mtime_utc": "2025-12-25T19:28:23+00:00",
+      "sha256": "4eefe98b98e85029b183875db6011d1617850d253c840406f81a0c134cdd21f3",
+      "internal": {
+        "rows": 46944,
+        "rows_with_cve_id": 27246
+      }
+    },
+    {
+      "source": "Exploit intelligence export (msf)",
+      "file": "data/Exploit_MSF",
+      "bytes": 4414300,
+      "mtime_utc": "2025-12-25T19:28:17+00:00",
+      "sha256": "657bfa84dab16fbc7fa0dcfc2018f3edf3e38251cefff071a782a51e7ed4c04c",
+      "internal": {
+        "rows": 6078,
+        "rows_with_cve_id": 3003
+      }
+    },
+    {
+      "source": "Exploit intelligence export (github)",
+      "file": "data/Exploit_GITHUB",
+      "bytes": 7093459,
+      "mtime_utc": "2025-12-25T19:28:32+00:00",
+      "sha256": "db569a738d52386d256c21647b234ddd3cdde24f8c6a2d75417b9a0bea4217e4",
+      "internal": {
+        "rows": 18718,
+        "rows_with_cve_id": 18706
+      }
+    },
+    {
+      "source": "Raw Nmap scan (vulscan.nse + vulners.nse)",
+      "file": "Output Example from ARS/10 - 192.168.179.145.txt",
+      "bytes": 159992,
+      "mtime_utc": "2022-03-26T02:32:26+00:00",
+      "sha256": "c01dbef7cfc5b246fab0d009735f50683d569e9c38a13f5c08b3ed99d72791c9",
+      "internal": {}
+    },
+    {
+      "source": "Raw Nmap scan (vulscan.nse + vulners.nse)",
+      "file": "Output Example from ARS/11 - 192.168.179.137.txt",
+      "bytes": 10159,
+      "mtime_utc": "2022-03-26T03:05:48+00:00",
+      "sha256": "73fb49bd868d535cc670fb92698ef46afc2d6f422973d68e6d3eedcc04f68869",
+      "internal": {}
+    },
+    {
+      "source": "Raw Nmap scan (vulscan.nse + vulners.nse)",
+      "file": "Output Example from ARS/20 - 192.168.179.132.txt",
+      "bytes": 43801,
+      "mtime_utc": "2022-03-26T03:51:00+00:00",
+      "sha256": "13912909dedeee14078205c0e3dd0429b31920d91c9ca2d43abb48d5ae832cc7",
+      "internal": {}
+    },
+    {
+      "source": "Raw Nmap scan (vulscan.nse + vulners.nse)",
+      "file": "Output Example from ARS/20 - 192.168.179.137.txt",
+      "bytes": 12400,
+      "mtime_utc": "2022-03-26T03:48:50+00:00",
+      "sha256": "8d8208c295d5afb0d80dff783ecff239ac3e1b9a1a2d3d74e53c7b9d81f6188d",
+      "internal": {}
+    },
+    {
+      "source": "Raw Nmap scan (vulscan.nse + vulners.nse)",
+      "file": "Output Example from ARS/20 - 192.168.179.143.txt",
+      "bytes": 41132,
+      "mtime_utc": "2022-03-26T03:48:52+00:00",
+      "sha256": "580aeb8914dbdb5cf644f949f038f06c3daa8a18b5dfa342e62ed11aa76f408c",
+      "internal": {}
+    },
+    {
+      "source": "Raw Nmap scan (vulscan.nse + vulners.nse)",
+      "file": "Output Example from ARS/20 - 192.168.179.145.txt",
+      "bytes": 13364,
+      "mtime_utc": "2022-03-26T03:48:56+00:00",
+      "sha256": "eda75a62a691a05529bea932a9298fb2a7102600b7631ebc42f493782d15f0a2",
+      "internal": {}
+    },
+    {
+      "source": "Raw Nmap scan (vulscan.nse + vulners.nse)",
+      "file": "Output Example from ARS/21 - 192.168.179.132.txt",
+      "bytes": 43801,
+      "mtime_utc": "2022-03-26T03:45:42+00:00",
+      "sha256": "10dfa5a47ddc45635e37aadc9a6408dcf1d8ee9543ab14ebe9848f9100256c86",
+      "internal": {}
+    },
+    {
+      "source": "Raw Nmap scan (vulscan.nse + vulners.nse)",
+      "file": "Output Example from ARS/21 - 192.168.179.135.txt",
+      "bytes": 22084,
+      "mtime_utc": "2022-03-26T03:43:28+00:00",
+      "sha256": "3f41bb0925f3b804858bf960bc7d9b8431b09ab11c047ba3f71ecb9c65f200cf",
+      "internal": {}
+    },
+    {
+      "source": "Raw Nmap scan (vulscan.nse + vulners.nse)",
+      "file": "Output Example from ARS/21 - 192.168.179.140.txt",
+      "bytes": 21905,
+      "mtime_utc": "2022-03-26T03:43:28+00:00",
+      "sha256": "2d622819bf81bcfd9bdc5c18f84c792f38f8d429acbc13fe4f5436783b0240e4",
+      "internal": {}
+    },
+    {
+      "source": "Raw Nmap scan (vulscan.nse + vulners.nse)",
+      "file": "Output Example from ARS/21 - 192.168.179.142.txt",
+      "bytes": 25923,
+      "mtime_utc": "2022-03-26T03:46:06+00:00",
+      "sha256": "c0f82b9d35d425fbb78689b538dcc6289972e4cc0be3eee3211199d1c48ac328",
+      "internal": {}
+    },
+    {
+      "source": "Raw Nmap scan (vulscan.nse + vulners.nse)",
+      "file": "Output Example from ARS/21 - 192.168.179.145.txt",
+      "bytes": 13364,
+      "mtime_utc": "2022-03-26T03:43:38+00:00",
+      "sha256": "cce4f9c65680367246ed86f03a0f8480c526e3cbd60bc3533e358e4419a75551",
+      "internal": {}
+    },
+    {
+      "source": "Raw Nmap scan (vulscan.nse + vulners.nse)",
+      "file": "Output Example from ARS/30 - 192.168.179.129.txt",
+      "bytes": 31431,
+      "mtime_utc": "2022-03-26T03:38:26+00:00",
+      "sha256": "1e1bd03535a4b5a931511a91eea86b8ee9a4f4e63b4536efa95004a494d4073b",
+      "internal": {}
+    },
+    {
+      "source": "Raw Nmap scan (vulscan.nse + vulners.nse)",
+      "file": "Output Example from ARS/30 - 192.168.179.135.txt",
+      "bytes": 68219,
+      "mtime_utc": "2022-03-26T03:38:36+00:00",
+      "sha256": "ec84bfc58fa4811a6fb2bf58f1e8a41adfd6b52e0ebb09063fee6e06c321856b",
+      "internal": {}
+    },
+    {
+      "source": "Raw Nmap scan (vulscan.nse + vulners.nse)",
+      "file": "Output Example from ARS/30 - 192.168.179.137.txt",
+      "bytes": 20328,
+      "mtime_utc": "2022-03-26T03:38:34+00:00",
+      "sha256": "b1fc20629a42e6c7964b426612a59676a9718138610e6de838b7bce92bb65c23",
+      "internal": {}
+    },
+    {
+      "source": "Raw Nmap scan (vulscan.nse + vulners.nse)",
+      "file": "Output Example from ARS/30 - 192.168.179.140.txt",
+      "bytes": 63051,
+      "mtime_utc": "2022-03-26T03:38:32+00:00",
+      "sha256": "4a4f64b2aba575447ff40f90fe4d66fed040a704ed772f9859767555abbfad27",
+      "internal": {}
+    },
+    {
+      "source": "Raw Nmap scan (vulscan.nse + vulners.nse)",
+      "file": "Output Example from ARS/30 - 192.168.179.148.txt",
+      "bytes": 537486,
+      "mtime_utc": "2022-03-26T03:38:32+00:00",
+      "sha256": "eefa55c76d6366a23255cb5a95a0197371d633dfdbc378fe54efe98b9405edc5",
+      "internal": {}
+    }
+  ]
+}

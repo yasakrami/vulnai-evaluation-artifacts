@@ -1,0 +1,400 @@
+{
+  "cve_id": "CVE-2017-5638",
+  "cvss": 10.0,
+  "epss": 0.94341,
+  "risk_score": 96.60459999999999,
+  "kev": true,
+  "kev_date_added": "2021-11-03",
+  "chain": {
+    "cwes": [
+      "CWE-20"
+    ],
+    "capecs": [
+      "CAPEC-10",
+      "CAPEC-101",
+      "CAPEC-104",
+      "CAPEC-108",
+      "CAPEC-109",
+      "CAPEC-110",
+      "CAPEC-120",
+      "CAPEC-13",
+      "CAPEC-135",
+      "CAPEC-136",
+      "CAPEC-14",
+      "CAPEC-153",
+      "CAPEC-182",
+      "CAPEC-209",
+      "CAPEC-22",
+      "CAPEC-23",
+      "CAPEC-230",
+      "CAPEC-231",
+      "CAPEC-24",
+      "CAPEC-250",
+      "CAPEC-261",
+      "CAPEC-267",
+      "CAPEC-28",
+      "CAPEC-3",
+      "CAPEC-31",
+      "CAPEC-42",
+      "CAPEC-43",
+      "CAPEC-45",
+      "CAPEC-46",
+      "CAPEC-47",
+      "CAPEC-473",
+      "CAPEC-52",
+      "CAPEC-53",
+      "CAPEC-588",
+      "CAPEC-63",
+      "CAPEC-64",
+      "CAPEC-664",
+      "CAPEC-67",
+      "CAPEC-7",
+      "CAPEC-71",
+      "CAPEC-72",
+      "CAPEC-73",
+      "CAPEC-78",
+      "CAPEC-79",
+      "CAPEC-8",
+      "CAPEC-80",
+      "CAPEC-81",
+      "CAPEC-83",
+      "CAPEC-85",
+      "CAPEC-88",
+      "CAPEC-9"
+    ],
+    "techniques_raw": [
+      "T1027",
+      "T1036.001",
+      "T1148",
+      "T1539",
+      "T1553.002",
+      "T1562.003",
+      "T1574.006",
+      "T1574.007"
+    ],
+    "techniques_active": [
+      "T1027",
+      "T1036.001",
+      "T1539",
+      "T1553.002",
+      "T1562.003",
+      "T1574.006",
+      "T1574.007"
+    ],
+    "capecs_with_link": [
+      "CAPEC-13",
+      "CAPEC-267",
+      "CAPEC-31",
+      "CAPEC-473"
+    ]
+  },
+  "techniques": {
+    "T1027": {
+      "name": "Obfuscated Files or Information",
+      "tactics": [
+        "defense-evasion"
+      ],
+      "d1_counts": {
+        "d1_intrusion-set": 18,
+        "d1_tool": 8,
+        "d1_malware": 122,
+        "d1_attack-pattern": 17,
+        "d1_campaign": 4,
+        "d1_course-of-action": 4,
+        "d1_x-mitre-detection-strategy": 1
+      },
+      "d1_examples": {
+        "attack-pattern": [
+          "Binary Padding",
+          "Command Obfuscation",
+          "Compile After Delivery",
+          "Compression",
+          "Dynamic API Resolution"
+        ],
+        "campaign": [
+          "2016 Ukraine Electric Power Attack",
+          "3CX Supply Chain Attack",
+          "C0015",
+          "C0017"
+        ],
+        "course-of-action": [
+          "Antivirus/Antimalware",
+          "Audit",
+          "Behavior Prevention on Endpoint",
+          "User Training"
+        ],
+        "intrusion-set": [
+          "APT-C-36",
+          "APT3",
+          "APT37",
+          "APT41",
+          "BackdoorDiplomacy"
+        ],
+        "malware": [
+          "ADVSTORESHELL",
+          "Action RAT",
+          "Agent Tesla",
+          "Amadey",
+          "Anchor"
+        ],
+        "tool": [
+          "Brute Ratel C4",
+          "CARROTBALL",
+          "Imminent Monitor",
+          "MCMD",
+          "Out1"
+        ],
+        "x-mitre-detection-strategy": [
+          "Behavioral Detection of Obfuscated Files or Information"
+        ]
+      }
+    },
+    "T1036.001": {
+      "name": "Invalid Code Signature",
+      "tactics": [
+        "defense-evasion"
+      ],
+      "d1_counts": {
+        "d1_malware": 6,
+        "d1_course-of-action": 1,
+        "d1_intrusion-set": 2,
+        "d1_attack-pattern": 1,
+        "d1_tool": 1,
+        "d1_x-mitre-detection-strategy": 1
+      },
+      "d1_examples": {
+        "attack-pattern": [
+          "Masquerading"
+        ],
+        "course-of-action": [
+          "Code Signing"
+        ],
+        "intrusion-set": [
+          "APT37",
+          "Windshift"
+        ],
+        "malware": [
+          "BADNEWS",
+          "Gelsemium",
+          "NETWIRE",
+          "Regin",
+          "SplatCloak"
+        ],
+        "tool": [
+          "PcShare"
+        ],
+        "x-mitre-detection-strategy": [
+          "Invalid Code Signature Execution Detection via Metadata and Behavioral Context"
+        ]
+      }
+    },
+    "T1539": {
+      "name": "Steal Web Session Cookie",
+      "tactics": [
+        "credential-access"
+      ],
+      "d1_counts": {
+        "d1_intrusion-set": 8,
+        "d1_course-of-action": 6,
+        "d1_malware": 16,
+        "d1_campaign": 1,
+        "d1_x-mitre-detection-strategy": 1
+      },
+      "d1_examples": {
+        "campaign": [
+          "SolarWinds Compromise"
+        ],
+        "course-of-action": [
+          "Audit",
+          "Multi-factor Authentication",
+          "Restrict Web-Based Content",
+          "Software Configuration",
+          "Update Software"
+        ],
+        "intrusion-set": [
+          "APT42",
+          "Evilnum",
+          "Kimsuky",
+          "Lotus Blossom",
+          "LuminousMoth"
+        ],
+        "malware": [
+          "BLUELIGHT",
+          "Chaes",
+          "CookieMiner",
+          "DarkGate",
+          "EVILNUM"
+        ],
+        "x-mitre-detection-strategy": [
+          "Detection of Web Session Cookie Theft via File, Memory, and Network Artifacts"
+        ]
+      }
+    },
+    "T1553.002": {
+      "name": "Code Signing",
+      "tactics": [
+        "defense-evasion"
+      ],
+      "d1_counts": {
+        "d1_malware": 50,
+        "d1_intrusion-set": 26,
+        "d1_campaign": 7,
+        "d1_tool": 2,
+        "d1_attack-pattern": 1,
+        "d1_x-mitre-detection-strategy": 1
+      },
+      "d1_examples": {
+        "attack-pattern": [
+          "Subvert Trust Controls"
+        ],
+        "campaign": [
+          "3CX Supply Chain Attack",
+          "APT41 DUST",
+          "C0015",
+          "Operation Dream Job",
+          "Operation Honeybee"
+        ],
+        "intrusion-set": [
+          "APT41",
+          "CopyKittens",
+          "Daggerfly",
+          "Darkhotel",
+          "FIN6"
+        ],
+        "malware": [
+          "Anchor",
+          "AppleJeus",
+          "BLINDINGCAN",
+          "BOOKWORM",
+          "BOOSTWRITE"
+        ],
+        "tool": [
+          "CSPY Downloader",
+          "QuasarRAT"
+        ],
+        "x-mitre-detection-strategy": [
+          "Detect Suspicious or Malicious Code Signing Abuse"
+        ]
+      }
+    },
+    "T1562.003": {
+      "name": "Impair Command History Logging",
+      "tactics": [
+        "defense-evasion"
+      ],
+      "d1_counts": {
+        "d1_course-of-action": 2,
+        "d1_attack-pattern": 1,
+        "d1_malware": 3,
+        "d1_intrusion-set": 4,
+        "d1_campaign": 2,
+        "d1_x-mitre-detection-strategy": 1,
+        "d1_tool": 1
+      },
+      "d1_examples": {
+        "attack-pattern": [
+          "Impair Defenses"
+        ],
+        "campaign": [
+          "ArcaneDoor",
+          "RedPenguin"
+        ],
+        "course-of-action": [
+          "Environment Variable Permissions",
+          "Operating System Configuration"
+        ],
+        "intrusion-set": [
+          "APT38",
+          "Medusa Group",
+          "Sea Turtle",
+          "UNC3886"
+        ],
+        "malware": [
+          "BPFDoor",
+          "Line Dancer",
+          "VIRTUALPITA"
+        ],
+        "tool": [
+          "SILENTTRINITY"
+        ],
+        "x-mitre-detection-strategy": [
+          "Detection Strategy for Impair Defenses via Impair Command History Logging across OS platforms."
+        ]
+      }
+    },
+    "T1574.006": {
+      "name": "Dynamic Linker Hijacking",
+      "tactics": [
+        "persistence",
+        "privilege-escalation",
+        "defense-evasion"
+      ],
+      "d1_counts": {
+        "d1_course-of-action": 2,
+        "d1_intrusion-set": 3,
+        "d1_malware": 6,
+        "d1_x-mitre-detection-strategy": 1,
+        "d1_attack-pattern": 1
+      },
+      "d1_examples": {
+        "attack-pattern": [
+          "Hijack Execution Flow"
+        ],
+        "course-of-action": [
+          "Execution Prevention",
+          "Operating System Configuration"
+        ],
+        "intrusion-set": [
+          "APT41",
+          "Aquatic Panda",
+          "Rocke"
+        ],
+        "malware": [
+          "COATHANGER",
+          "Ebury",
+          "HiddenWasp",
+          "Hildegard",
+          "MEDUSA"
+        ],
+        "x-mitre-detection-strategy": [
+          "Detection Strategy for Hijack Execution Flow: Dynamic Linker Hijacking"
+        ]
+      }
+    },
+    "T1574.007": {
+      "name": "Path Interception by PATH Environment Variable",
+      "tactics": [
+        "persistence",
+        "privilege-escalation",
+        "defense-evasion"
+      ],
+      "d1_counts": {
+        "d1_tool": 2,
+        "d1_x-mitre-detection-strategy": 1,
+        "d1_course-of-action": 3,
+        "d1_attack-pattern": 1,
+        "d1_malware": 1
+      },
+      "d1_examples": {
+        "attack-pattern": [
+          "Hijack Execution Flow"
+        ],
+        "course-of-action": [
+          "Audit",
+          "Execution Prevention",
+          "Restrict File and Directory Permissions"
+        ],
+        "malware": [
+          "DarkGate"
+        ],
+        "tool": [
+          "Empire",
+          "PowerSploit"
+        ],
+        "x-mitre-detection-strategy": [
+          "Detection Strategy for Hijack Execution Flow using Path Interception by PATH Environment Variable."
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,4 @@
+link_source,capec_with_any_link,capec_with_active_link,capec_total,capec_pct_active_link,techniques_referenced_raw,techniques_active_after_resolution,techniques_active_total,techniques_pct_active_covered,cwe_weakness_with_path,cwe_weakness_total,cwe_pct_with_path,cve_with_complete_path,cve_corpus,cve_pct_complete_path
+attack_side,32,29,615,4.715447154471545,36,31,691,4.486251808972503,31,968,3.2024793388429753,26932,285806,9.423175160773392
+capec_side,177,177,615,28.78048780487805,189,187,691,27.062228654124457,149,968,15.392561983471074,48781,285806,17.067871213340517
+union,179,178,615,28.943089430894307,225,191,691,27.6410998552822,149,968,15.392561983471074,48781,285806,17.067871213340517

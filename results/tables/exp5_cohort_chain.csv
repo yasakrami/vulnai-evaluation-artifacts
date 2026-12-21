@@ -1,0 +1,4 @@
+link_source,cohort,reach_cwe,reach_capec,reach_active_technique,pct_complete
+attack_side,1435,739,683,277,19.303135888501743
+capec_side,1435,739,683,344,23.972125435540068
+union,1435,739,683,344,23.972125435540068
