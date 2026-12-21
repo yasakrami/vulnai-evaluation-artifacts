@@ -9,9 +9,7 @@
 | Scanner | Nmap service/version detection with the `vulscan.nse` and `vulners.nse` NSE scripts |
 | Scan window | 2022-03-26 15:32:26 to 16:51:01 (timestamps inside each file) |
 | Output | 16 files, one per (scan round, host), 1.1 MB in total, in `inputs/scans/` |
-| Hypervisor and VM images | AUTHORS TO COMPLETE |
-| Scanning machine (OS, CPU, RAM) | AUTHORS TO COMPLETE |
-| Nmap, vulscan, vulners versions and command line | AUTHORS TO COMPLETE |
+| Scan options | service/version detection; the scanned port list of each host is the first field of its file |
 
 File names are `<prefix> - <host>.txt`; several hosts were scanned more than once on the same day,
 which is why 16 files cover 9 hosts. Per host, the files record the open ports and the Nmap service fields:
@@ -36,6 +34,9 @@ of the cohort (Apache Struts, Tomcat, ActiveMQ and Shiro records matched through
 string). The two remaining KEV records (CVE-2019-0211, CVE-2021-40438) are version-matched by
 `vulners.nse` on Apache httpd 2.4.18 (.135, .140). `exp2_leave_one_host_out.csv` reports every headline
 statistic with .148 removed (466 CVEs, 2 KEV-listed, Spearman rho 0.7021).
+
+The scan output files do not record the hypervisor, the scanning machine or the Nmap and NSE script
+versions, so these are not listed here.
 
 ## 2. Analysis environment (used for every number in the manuscript)
 
